@@ -1,0 +1,194 @@
+/* ==========================================
+   GLOBAL RESET & BASE STYLES
+========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #18191c; /* Dark Shinobi background */
+    color: #e0e0e0;
+}
+
+/* ==========================================
+   HEADER & NAVIGATION
+========================================== */
+header {
+    background: #111113;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+    border-bottom: 3px solid #ff6600; /* Konoha Orange Accent */
+}
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: #ff6600; /* Vibrant Naruto Orange */
+    padding: 18px 20px;
+    box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #111113;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   MAIN CONTENT SECTIONS
+========================================== */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #ff6600;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 20px;
+    color: #b0b3b8;
+}
+
+section img {
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================
+   TEAM 7 / CREW CARDS
+========================================== */
+.crew {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+article {
+    background: #242526;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    border: 1px solid #3a3b3c;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    width: 230px;
+}
+
+article:hover {
+    transform: translateY(-8px);
+    border-color: #ff6600;
+}
+
+article img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+article h3 {
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+article p {
+    color: #ff6600;
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+/* ==========================================
+   GALLERY & FIGURES
+========================================== */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.gallery figure {
+    background: #242526;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    border: 1px solid #3a3b3c;
+    transition: transform 0.3s ease;
+}
+
+.gallery figure:hover {
+    transform: scale(1.03);
+}
+
+.gallery img {
+    width: 260px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 0;
+}
+
+figcaption {
+    color: #e0e0e0;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+footer {
+    text-align: center;
+    background: #111113;
+    color: #b0b3b8;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 2px solid #3a3b3c;
+}
+
+footer p {
+    font-style: italic;
+    color: #ff6600;
+}
